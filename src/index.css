@@ -1,0 +1,70 @@
+*{
+  padding: 0%;
+  margin: 0%;
+}
+.main{
+  background-color: rgb(150, 213, 255);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 922px;
+  flex-direction: column;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.a{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.a h1{
+  background: linear-gradient(to right, rgb(17, 0, 255),rgb(111, 0, 255));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.a p{
+  font-size: 18px;
+  color: rgb(75, 75, 75);
+}
+.icon{
+  color: white;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: linear-gradient(to right, rgb(17, 0, 255), rgb(111, 0, 255));
+}
+.b{
+  background-color: white;
+  border-radius: 10px;
+  width: 500px;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.b p{
+  color: grey;
+}
+.b input{
+  width: 400px;
+  height: 30px;
+  border-radius: 5px;
+  border: 1px solid grey;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-left: 5px;
+}
+.b button{
+  width: 250px;
+  height: 30px;
+  background: linear-gradient(to right, rgb(17, 0, 255), rgb(111, 0, 255));
+  color: white;
+  border-radius: 5px;
+}
